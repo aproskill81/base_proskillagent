@@ -13,3 +13,5 @@ The agent checks whether one party is trusted, endorsed, or authorized by anothe
 
 ## Future Vision
 The long-term vision is a clean trust layer on Base where agents can evaluate relationships, create portable trust certificates, and support more credible onchain interactions.
+
+## First $$$
